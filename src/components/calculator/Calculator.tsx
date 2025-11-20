@@ -77,32 +77,32 @@ const Calculator = () => {
   ];
 
   return (
-    <div className="flex items-center justify-center h-screen bg-gray-100">
-      <div className="bg-white p-6 rounded-2xl shadow-xl w-64">
-        <div className="mb-4 p-3 bg-gray-200 rounded text-right text-xl font-mono">
-          {input || "0"}
-        </div>
-        <div className="grid grid-cols-4 gap-3">
-          {buttons.map((btn) => (
-            <button
-              key={btn.label}
-              onClick={() => handleClick(btn.label)}
-              className={
-                `p-4 rounded-full text-xl font-semibold transition flex items-center justify-center ` +
-                (btn.type === "operator"
-                  ? "bg-orange-500 text-white hover:bg-orange-600"
-                  : btn.type === "function"
-                    ? "bg-gray-300 text-black hover:bg-gray-400"
-                    : "bg-gray-600 text-white hover:bg-gray-700") +
-                (btn.wide ? " col-span-2" : "")
-              }
-            >
-              {btn.label}
-            </button>
-          ))}
-        </div>
+
+    <div className="bg-white p-6 rounded-2xl shadow-xl w-64">
+      <div className="mb-4 p-3 bg-gray-200 rounded text-black text-right text-xl font-mono">
+        {input || "0"}
+      </div>
+      <div className="grid grid-cols-4 gap-3">
+        {buttons.map((btn) => (
+          <button
+            key={btn.label}
+            onClick={() => handleClick(btn.label)}
+            className={
+              `p-4 rounded-full text-xl font-semibold transition flex items-center justify-center ` +
+              (btn.type === "operator"
+                ? "!bg-orange-500 text-white !hover:bg-orange-600"
+                : btn.type === "function"
+                  ? "!bg-gray-300 text-black !hover:bg-gray-400"
+                  : "!bg-gray-600 text-white !hover:bg-gray-700") +
+              (btn.wide ? " col-span-2" : "")
+            }
+          >
+            {btn.label}
+          </button>
+        ))}
       </div>
     </div>
+
   );
 }
 
