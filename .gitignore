@@ -9,3 +9,5 @@ dist/
 *.swp
 .DS_Store
 /coverage
+*storybook.log
+storybook-static
