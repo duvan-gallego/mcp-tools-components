@@ -1,0 +1,11 @@
+node_modules/
+build/
+src/client/
+dist/
+*.log
+.env*
+.idea/
+.vscode/
+*.swp
+.DS_Store
+/coverage
