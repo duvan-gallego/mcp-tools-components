@@ -41,8 +41,8 @@ const Timer = () => {
         <button
           onClick={toggleTimer}
           className={`py-2 px-6 rounded-full text-white text-lg font-medium transition-all duration-300 ${isActive
-            ? "bg-red-500 hover:bg-red-600"
-            : "bg-blue-500 hover:bg-blue-600"
+            ? "!bg-red-500 hover:bg-red-600"
+            : "!bg-blue-500 hover:bg-blue-600"
             }`}
         >
           {isActive ? "Pause" : "Start"}
@@ -50,7 +50,7 @@ const Timer = () => {
 
         <button
           onClick={resetTimer}
-          className="py-2 px-6 rounded-full bg-gray-500 hover:bg-gray-600 text-white text-lg font-medium transition-all duration-300"
+          className="py-2 px-6 rounded-full !bg-gray-500 hover:!bg-gray-600 text-white text-lg font-medium transition-all duration-300"
         >
           Reset
         </button>
