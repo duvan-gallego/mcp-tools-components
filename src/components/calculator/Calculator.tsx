@@ -53,7 +53,7 @@ const Calculator = () => {
         break;
       case "=":
         try {
-          const result = eval(input);
+          const result = (0, eval)(input);
           setInput(String(result));
         } catch {
           setInput("Error");
@@ -102,7 +102,6 @@ const Calculator = () => {
         ))}
       </div>
     </div>
-
   );
 }
 
