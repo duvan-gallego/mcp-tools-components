@@ -41,16 +41,16 @@ const JsonFormatter: React.FC = () => {
       <div className="flex gap-2 justify-end">
         <button
           onClick={formatJson}
-          className="px-4 py-2 !bg-blue-600 text-white rounded-md 
-                     hover:!bg-blue-700 transition"
+          className="px-4 py-2 bg-blue-600 text-white rounded-md 
+                     hover:bg-blue-700 transition"
         >
           Format JSON
         </button>
 
         <button
           onClick={copyToClipboard}
-          className="px-4 py-2 !bg-green-600 text-white rounded-md 
-                     hover:!bg-green-700 transition"
+          className="px-4 py-2 bg-green-600 text-white rounded-md 
+                     hover:bg-green-700 transition"
         >
           {copied ? "Copied!" : "Copy"}
         </button>
