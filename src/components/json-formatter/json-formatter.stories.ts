@@ -1,17 +1,17 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 
-import UnitConverter from './UnitConverter';
+import JsonFormatter from './json-formatter';
 
 
 const meta = {
-  title: 'Tools/UnitConverter',
-  component: UnitConverter,
+  title: 'Tools/JsonFormatter',
+  component: JsonFormatter,
   parameters: {
     layout: 'centered',
   },
 
   tags: ['autodocs'],
-} satisfies Meta<typeof UnitConverter>;
+} satisfies Meta<typeof JsonFormatter>;
 
 export default meta;
 

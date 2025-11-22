@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 
-import Timer from './Timer';
+import Timer from './timer';
 
 
 const meta = {

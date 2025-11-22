@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 
-import Calculator from './Calculator';
+import Calculator from './calculator';
 
 
 const meta = {
